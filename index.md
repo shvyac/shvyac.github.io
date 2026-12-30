@@ -98,3 +98,4 @@ Each badge shows the repository's GitHub star count (★) and fork count.
 | [awesome-vpn-router-security](https://github.com/shvyac/awesome-vpn-router-security) ![awesome-vpn-router-security: stars and forks](https://shvyac.github.io/b/_/awesome-vpn-router-security.svg) | Open-source VPN, router, and network security tools | VPN・ルーター・ネットワークセキュリティのオープンソースツール |
 | [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![awesome-web-app-design: stars and forks](https://shvyac.github.io/b/_/awesome-web-app-design.svg) | Free resources for web and app design | Web・アプリデザインの無料リソース |
 
+<!-- trigger Pages deployment -->
